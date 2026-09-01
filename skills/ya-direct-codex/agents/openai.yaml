@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yandex Direct Engineering"
+  short_description: "Audit and operate Yandex Direct safely"
+  default_prompt: "Use $ya-direct-codex to audit this Yandex Direct setup and prepare an evidence-backed, approval-gated change set."

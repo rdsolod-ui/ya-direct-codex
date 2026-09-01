@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Yandex Direct",
+      "description": "Evidence-backed Yandex Direct audits, optimization, measurement, API v5, and controlled operations.",
+      "skills": [
+        "ya-direct-codex"
+      ]
+    }
+  ]
+}
