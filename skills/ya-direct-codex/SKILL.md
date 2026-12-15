@@ -112,3 +112,11 @@ findings, calculations, exact changes made or explicitly not made, validation,
 remaining risks and next decision. When changes were executed, include backup
 coordinates, object-level results and rollback readiness without exposing
 secrets.
+
+## Разметка и обновление кампаний
+
+1. Выгрузи параметры кампании, групп, ссылок, быстрых ссылок и товарного фида. Сравни конечные URL после подстановки на каждом уровне. Сохрани действующий словарь источников, utm_id и якоря. Не добавляй второй ключ поверх существующего.
+
+2. Раздели Поиск и РСЯ. Общее ядро — ad_group_id={gbid}, ad_id={ad_id}, criterion_id={phrase_id}, network={source_type}, placement={source}, ad_device_type={device_type}, ad_region_id={region_id}. Для Поиска проверь match_type, matched_keyword, position_type, position. Для сетей проверь retargeting_id и ранее настроенный yd_site. Перед записью сверь макросы с документацией типа объявления. Пустое значение не приравнивай к нулю.
+
+3. Составь таблицу ID → прежние TrackingParams → новые → причины. Проверь одну согласованную кампанию, перечитай её и сравни состояния, ставки и бюджеты. Для остальных допускай только согласованный diff. При расхождении остановись и восстанови исходное значение только при отсутствии чужих правок. Проверь конечный переход отдельно от ответа API.
